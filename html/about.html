@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link href="../css/indec.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="../Images/logo blue.png" alt="logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="#bbb" onclick="showOverlayp()">PRICING</a></li>
+        <li><a href="about.html" class="active">ABOUT US</a></li>
+      </ul>
+    </nav>
+    <button class="login-btn"><a href="#aaa" onclick="showOverlay()">Login</a></button>
+  </header>
+ 
+   <div class="bbb" id="bbb">
+    <div class="containerp pt-5">
+      <h2 class="text-decoration-underline">CONTACT US</h2>
+      <h4>We Serve Tournaments, From Large To Small!</h4>
+      <h4>Contact Us Now For Pricing For Your Tournament</h4>
+      <h4><a href="#">Pricing@Skillsphereclub.Com</a></h4>
+    </div>
+  </div>
+
+  <div class="aaa" id="aaa">
+    <div class="containerl">
+    
+    <!-- Left side image -->
+    <div class="left">
+      <img src="../Images/download (10).jpeg" alt="Runner Image">
+    </div>
+
+    <!-- Right side form -->
+    <div class="right">
+      <div class="tabs">
+        <button id="loginTab" class="active">Login</button>
+        <button id="signupTab">Signup</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form active">
+        <input type="text" placeholder="Enter Your Username/Email" required>
+        <input type="password" placeholder="Enter Your Password" required>
+        <label>
+          <input type="checkbox"> Remember Me?
+        </label>
+        <button type="submit" class="btnl">Login</button>
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Need an Account? <a href="#" id="switchSignup">Sign Up</a></p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signupForm" class="form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Create Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="btnl">Signup</button>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Already have an account? <a href="#" id="switchLogin">Login</a></p>
+      </form>
+    </div>
+  </div>
+  </div>  
+
+  <!-- About Content -->
+  <div class="about-container">
+    <h1 class="fw-bold text-center">About Us</h1>
+
+    <h3 class="fw-bold">Connecting People Through Passion & Play</h3>
+    <p>
+      Welcome to [Your Club Name], a vibrant social club dedicated to building connections,
+      fostering talent, and creating memorable experiences through organized tournaments and events.
+    </p>
+    <p>
+      Our online platform makes it easy for members and participants to discover, register,
+      and compete in a wide variety of tournaments—all from the comfort of their devices.
+    </p>
+
+    <h3 class="fw-bold">Our Purpose</h3>
+    <p><strong>We believe that competition builds community and character. That’s why we host events that are:</strong></p>
+    <ul class="fs-3">
+      <li>Inclusive</li>
+      <li>Engaging</li>
+      <li>Fairly judged</li>
+      <li>Open to all skill levels</li>
+    </ul>
+    <p>
+      From chess and quizzes to cricket and e-sports, we’re here to bring people together
+      through the spirit of healthy competition.
+    </p>
+
+    <h3 class="fw-bold">What We Offer:</h3>
+    <div class="services">
+      <div class="service-item">
+        <h4>Seamless Online Registration</h4>
+        <img src="../Images/a7e2d9a15ebe6e8ebb4431d5e0aefe77.jpg" alt="Registration">
+      </div>
+      <div class="service-item">
+        <h4>Seamless Online Registration</h4>
+        <img src="../Images/Clean-Event-Schedule-Poster-Example.jpg" alt="Schedule">
+      </div>
+      <div class="service-item">
+        <h4>Leaderboard Tracking & Results</h4>
+        <img src="../Images/219303a89f4891814428f34a23dd6622.jpg" alt="Leaderboard">
+      </div>
+      <div class="service-item">
+        <h4>Digital Certificates & Badges</h4>
+        <img src="../Images/Free Vector _ Online certification with tablet.jpeg" alt="Certificate">
+      </div>
+      <div class="service-item">
+        <h4>Community-Driven Engagement</h4>
+        <img src="../Images/🌟 Superando a Frustração na Promoção_ Dicas Infalíveis para o Sucesso! 🚀.jpeg" alt="Community">
+      </div>
+    </div>
+
+    <div class="club-section">
+      <h3 class="fw-bold">A Club That Cares</h3>
+      <p>
+        At [Your Club Name], we’re more than just organizers—we’re a family of thinkers, gamers,
+        athletes, and creatives who believe in the power of participation.
+      </p>
+      <p>
+        We use our online registration system to ensure every event runs smoothly
+        and every participant feels valued.
+      </p>
+      <img src="../Images/download (5).jpeg" alt="Club Event">
+    </div>
+
+    <h3 class="fw-bold">Get Involved</h3>
+    <p>
+      Interested in playing, volunteering, or partnering with us?<br>
+      Join our next event or get in touch—we’d love to hear from you.
+    </p>
+    <p>
+      [Register for Upcoming Tournaments] | [Contact Us]
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <img src="../Images/logo pink.png" alt="logo" width="250px">
+    <div>
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="pricing.html">PRICING</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>STAY CONNECTED</h3>
+      <ul>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="sports.html">SPORTS</a></li>
+        <li><a href="profile.html">PROFILE</a></li>
+      </ul>
+    </div>
+    <div class="contact-info">
+      <h3>CONTACT US</h3>
+      <p>📍 123 Gaming Arena Blvd, City, State,<br>&nbsp;&nbsp; Zip Code, Country</p>
+      <p>📞 +91 XXXXXXXXXX</p>
+      <p>📧 Support@Yourpartystore.Com</p>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📷</a>
+        <a href="#">📱</a>
+        <a href="#">💼</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/index.js"></script>
+
+</body>
+</html>

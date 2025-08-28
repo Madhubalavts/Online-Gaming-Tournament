@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Tournament Champions 2024</title>
+  <style>
+    .section {
+      background: url('https://i.ibb.co/Zmcvj7m/chess-bg.jpg') no-repeat center center/cover;
+      padding: 50px 20px;
+      color: #111;
+    }
+
+    .champions-container {
+      max-width: 1100px;
+      margin: auto;
+      background: rgba(255,255,255,0.9);
+      padding: 30px;
+      border-radius: 12px;
+    }
+
+    .champion {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 40px;
+      gap: 20px;
+    }
+
+    .champion:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .champion img {
+      width: 160px;
+      height: 200px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .champion-info {
+      background: #fdf6e3;
+      border-left: 5px solid #d4af37;
+      padding: 15px;
+      border-radius: 8px;
+      min-width: 200px;
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .champion-info h3 {
+      margin: 0;
+      font-size: 1.2em;
+      color: #222;
+    }
+
+    .champion-info p {
+      margin: 5px 0;
+      font-size: 0.9em;
+      color: #444;
+    }
+
+    .achievements {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .achievements h4 {
+      margin: 5px 0 10px;
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    .achievements ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .achievements li {
+      margin-bottom: 8px;
+    }
+
+    .closing-note {
+      text-align: center;
+      margin-top: 30px;
+      font-style: italic;
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .champion {
+        flex-direction: column;
+        align-items: center;
+      }
+      .champion:nth-child(even) {
+        flex-direction: column;
+      }
+      .achievements {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="section">
+    <div class="champions-container ms-5">
+      <h2 class="fw-bold">Chess Tournament Champions – 2024</h2>
+      <h4>Meet the minds that ruled the board last year in our biggest chess tournaments!</h4>
+
+      <!-- Champion 1 -->
+      <div class="champion">
+        <div class="champion-info">
+          <img src="https://i.ibb.co/zxFkzyy/gukesh.jpg" alt="Player">
+          <h3>Gukesh Dommaraju</h3>
+          <p><b>FIDE Rating:</b> 2787</p>
+          <p><b>Age:</b> 18</p>
+        </div>
+        <div class="achievements">
+          <h4>Achievements:</h4>
+          <ul>
+            <li>Reigning World Chess Champion (2024), youngest in history at 18 years and 195 days.</li>
+            <li>Winner of the 2024 Candidates Tournament.</li>
+            <li>Gold medalist at the 2024 Chess Olympiad.</li>
+            <li>Known for exceptional calculation skills and composure under pressure.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Champion 2 -->
+      <div class="champion">
+        <div class="champion-info">
+          <img src="https://i.ibb.co/xXpsN5p/arjun.jpg" alt="Player">
+          <h3>Arjun Erigaisi</h3>
+          <p><b>FIDE Rating:</b> 2782</p>
+          <p><b>Age:</b> 21</p>
+        </div>
+        <div class="achievements">
+          <h4>Achievements:</h4>
+          <ul>
+            <li>Ranked world number 4 as of April 2024.</li>
+            <li>Notable victories in our League.</li>
+            <li>Consistent top-tier performances in international tournaments.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Champion 3 -->
+      <div class="champion">
+        <div class="champion-info">
+          <img src="https://i.ibb.co/hy90wJr/pragg.jpg" alt="Player">
+          <h3>Praggnanandhaa</h3>
+          <p><b>FIDE Rating:</b> 2758</p>
+          <p><b>Age:</b> 19</p>
+        </div>
+        <div class="achievements">
+          <h4>Achievements:</h4>
+          <ul>
+            <li>Strong performances in the Superbet Chess Classic.</li>
+            <li>Defeated top players like Nodirbek Abdusattorov.</li>
+            <li>Recognized as one of the most promising young talents globally.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="closing-note">
+        These players exemplify the rising prominence of Indian chess on the global stage, showcasing exceptional talent and dedication.
+      </p>
+    </div>
+  </section>
+</body>
+</html>

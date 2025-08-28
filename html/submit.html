@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit</title>
+  <link href="../css/indec.css" rel="stylesheet">
+  <style>
+    .containers {
+      max-width: 450px;
+      margin: 50px auto;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .containers h2 {
+      margin-bottom: 15px;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .containers img {
+      margin: 10px auto;
+      display: block;
+    }
+
+    .success{
+        color: rgb(174, 168, 168);
+    }
+
+    .btn {
+      margin-top: 15px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .btn a{
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    }
+
+    .btn:hover {
+      background: #92b8e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="containers">
+    <h2>CREATE YOUR PLAYER PROFILE</h2><hr>
+    <img src="../Images/profile.png" alt="profile icon" width="70px">
+    <img src="../Images/success (1).gif" alt="submit GIF" width="100%">
+    <h2 class="success">Your Profile Added Successfully</h2>
+    <form id="playerForm">
+      <button type="submit" class="btn"><a href="tournaments.html">Select Your Tournament</a> </button>
+    </form>
+  </div>
+  <script src="../js/index.js">  </script>
+</body>
+</html>

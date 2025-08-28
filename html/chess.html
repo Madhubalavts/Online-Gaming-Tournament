@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link href="../css/indec.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="../Images/logo blue.png" alt="logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html" class="active">TOURNAMENTS</a></li>
+        <li><a href="#bbb" onclick="showOverlayp()">PRICING</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </nav>
+    <button class="login-btn"><a href="#aaa" onclick="showOverlay()">Login</a></button>
+  </header>
+ 
+   <div class="bbb" id="bbb">
+    <div class="containerp pt-5">
+      <h2 class="text-decoration-underline">CONTACT US</h2>
+      <h4>We Serve Tournaments, From Large To Small!</h4>
+      <h4>Contact Us Now For Pricing For Your Tournament</h4>
+      <h4><a href="#">Pricing@Skillsphereclub.Com</a></h4>
+    </div>
+  </div>
+  
+  <div class="aaa" id="aaa">
+    <div class="containerl">
+    
+    <!-- Left side image -->
+    <div class="left">
+      <img src="../Images/download (10).jpeg" alt="Runner Image">
+    </div>
+
+    <!-- Right side form -->
+    <div class="right">
+      <div class="tabs">
+        <button id="loginTab" class="active">Login</button>
+        <button id="signupTab">Signup</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form active">
+        <input type="text" placeholder="Enter Your Username/Email" required>
+        <input type="password" placeholder="Enter Your Password" required>
+        <label>
+          <input type="checkbox"> Remember Me?
+        </label>
+        <button type="submit" class="btnl">Login</button>
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Need an Account? <a href="#" id="switchSignup">Sign Up</a></p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signupForm" class="form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Create Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="btnl">Signup</button>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Already have an account? <a href="#" id="switchLogin">Login</a></p>
+      </form>
+    </div>
+  </div>
+  </div>  
+
+  <!-- chess -->
+   <div class="d-flex">
+    <div class="col-md-4">
+        <img class="chessimg" src="../Images/Vista de peças de xadrez com fundo dramático e místico _ imagem gerada com IA.jpeg" alt="chess">
+    </div>
+    <div class="col-md-4 mt-5 pt-5">
+        <h2 class="fw-bold">Chess</h2>
+        <h2 class="fw-bold">Date & Venue</h2>
+        <h2 class="fw-bold">Tournament Schedule:</h2>
+        <ul>
+            <li><h4>Event Date:[July 15, 2025]</h4></li>
+            <li><h4>Check-In-Time:[E.G., 9:00 AM IST]</h4></li>
+            <li><h4>Match Start Time: [E.G., 10:00 AM IST]</h4></li>
+            <li><h4>Result Announcement: [E.G., 6:00 PM IST]</h4></li>
+        </ul>
+    </div>
+   </div>
+
+   <!-- offline -->
+    <div class="d-flex ms-5 mt-5 ">
+        <div class="col-md-6">
+            <h2 class="fw-bold">Offline Tournaments:</h2>
+            <h4>[Venue Name]</h4>
+            <h4>[Full Address]</h4>
+            <h4>[City, State, PIN]</h4>
+        </div>
+        <div class="col-md-6">
+            <h2 class="fw-bold">Eligibility Criteria:</h2>
+            <ul>
+                <li><h4>Open To Individuals Agedn 13+ (Unless Started Otherwise).</h4></li>
+                <li><h4>Vaild ID May Be Required For Prize Distribution.</h4></li>
+                <li><h4>Some Tournaments May Require Prior Ranking Or Skill <br>Verification.</h4></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- rules -->
+     <div>
+        <h2 class="fw-bold ms-5">General Rules:</h2>
+        <ul class="ms-5">
+            <li><h4>Participants Must Register Before The Deadline.</h4></li>
+            <li><h4>Only One Entry Per Person Is Allowed Per Tournament.</h4></li>
+            <li><h4>Use Of Unfair Means, Bots Or Cheats Will Lead To <br> Disqualification.</h4></li>
+            <li><h4>Participants Must Follow The Code Of Conduct Set By The <br>Organizers.</h4></li>
+        </ul>
+     </div>
+
+     <!-- QR -->
+      <div class="d-flex">
+        <div class="col-md-8">
+          <h2 class="fw-bold ms-5 mt-5">Quick & Secure UPI Payment</h2><br>
+          <h4 class="ms-5">To Complete Your Tournament Registration, Simply Scan The QR Code Below <br> Using Any UPI App (Google Pay, PhonePe, Paytm,
+          BHIM, etc.).</h4>
+        </div>
+        <div class="col-md-4">
+          <h4 class="fw-bold">Scan & Pay</h4>
+          <img src="../Images/QR  code.jpeg" alt="QR code" width="200px">
+        </div>
+      </div>
+
+      <!-- payment -->
+       <div class="ms-5">
+        <h2 class="fw-bold">Payment Instructions:</h2>
+        <ol>
+          <li><h4>Open Your Preferred UPI App.</h4></li>
+          <li><h4>Tap On Scan & Pay.</h4></li>
+          <li><h4>Scan The QR Code Below.</h4></li>
+          <li><h4>Enter The Exact Amount: ₹[Entry Fee Amount]</h4></li>
+          <li><h4>In The Notes Or Remarks, Mention:<br>Your Name + Tournament Code (E.G., Ravi Kumar - CHESS25)</h4></li>
+          <li><h4>Complete The Payment And Take A Screenshot Of The Confirmation.</h4></li>
+        </ol>
+        <button type="submit" class="btn1"><a href="payment.html">Pay Entry Fee</a> </button>
+       </div>
+
+  <!-- Footer -->
+  <footer>
+    <img src="../Images/logo pink.png" alt="logo" width="250px">
+    <div>
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="pricing.html">PRICING</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>STAY CONNECTED</h3>
+      <ul>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="sports.html">SPORTS</a></li>
+        <li><a href="profile.html">PROFILE</a></li>
+      </ul>
+    </div>
+    <div class="contact-info">
+      <h3>CONTACT US</h3>
+      <p>📍 123 Gaming Arena Blvd, City, State,<br>&nbsp;&nbsp; Zip Code, Country</p>
+      <p>📞 +91 XXXXXXXXXX</p>
+      <p>📧 Support@Yourpartystore.Com</p>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📷</a>
+        <a href="#">📱</a>
+        <a href="#">💼</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tournaments</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link href="../css/indec.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="../Images/logo blue.png" alt="logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html" class="active">TOURNAMENTS</a></li>
+        <li><a href="#bbb" onclick="showOverlayp()">PRICING</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </nav>
+    <button class="login-btn"><a href="#aaa" onclick="showOverlay()">Login</a></button>
+  </header>
+ 
+   <div class="bbb" id="bbb">
+    <div class="containerp pt-5">
+      <h2 class="text-decoration-underline">CONTACT US</h2>
+      <h4>We Serve Tournaments, From Large To Small!</h4>
+      <h4>Contact Us Now For Pricing For Your Tournament</h4>
+      <h4><a href="#">Pricing@Skillsphereclub.Com</a></h4>
+    </div>
+  </div>
+  
+  <div class="aaa" id="aaa">
+    <div class="containerl">
+    
+    <!-- Left side image -->
+    <div class="left">
+      <img src="../Images/download (10).jpeg" alt="Runner Image">
+    </div>
+
+    <!-- Right side form -->
+    <div class="right">
+      <div class="tabs">
+        <button id="loginTab" class="active">Login</button>
+        <button id="signupTab">Signup</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form active">
+        <input type="text" placeholder="Enter Your Username/Email" required>
+        <input type="password" placeholder="Enter Your Password" required>
+        <label>
+          <input type="checkbox"> Remember Me?
+        </label>
+        <button type="submit" class="btnl">Login</button>
+        <a href="#" class="forgot">Forgot Password?</a>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Need an Account? <a href="#" id="switchSignup">Sign Up</a></p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signupForm" class="form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Create Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit" class="btnl">Signup</button>
+
+        <div class="divider"><span>Or</span></div>
+
+        <div class="social">
+          <button class="google"><img src="../Images/google.png"></button>
+          <button class="facebook"><img src="../Images/facebook.png"></button>
+          <button class="linkedin"><img src="../Images/linkedin.png"></button>
+        </div>
+
+        <p class="switch">Already have an account? <a href="#" id="switchLogin">Login</a></p>
+      </form>
+    </div>
+  </div>
+  </div>
+
+  <!-- Tournaments Content -->
+  <div class="about-container">
+    <h2 class="fw-bold text-center">SELECT YOUR SPORTS TOURNAMENT</h2><br>
+    <h4 class="fw-bold text-center">Browse Available Tournaments And Pick The One That Matches Your Interests Or Skills.</h4>
+    </div>
+
+  <h2 class="ms-5 mt-5 fw-bold">Solo Games:</h2>  
+  
+  <div class="container2">
+    <!-- chess -->
+    <div class="card2"><a href="chess.html">
+      <h3 class="text-center">Chess</h3>
+      <img src="../Images/Vista de peças de xadrez com fundo dramático e místico _ imagem gerada com IA.jpeg" alt="chess">
+      </a>
+    </div>
+
+    <!-- marathon-->
+    <div class="card2"><a href="#">
+      <h3 class="text-center">Marathon</h3>
+      <img src="../Images/St_ Patrick_s Day is a running and riding holiday thanks to John and Carol O_Donnell.jpeg" alt="marathon">
+      </a>
+    </div>
+
+    <!-- athlete -->
+    <div class="card2"><a href="#">
+      <h3 class="text-center">Athlete</h3>
+      <img src="../Images/download (9).jpeg" alt="athlete">
+      </a>
+    </div>
+  </div><br>
+
+  <h2 class="ms-5 mt-5 fw-bold">Team Games:</h2>  
+  
+  <div class="container2">
+    <!-- cricket -->
+    <div class="card2"><a href="#">
+      <h3 class="text-center">Cricket</h3>
+      <img src="../Images/Cricket - My very favorite sport.jpeg" alt="cricket">
+      </a>
+    </div>
+
+    <!-- volleyball-->
+    <div class="card2"><a href="#">
+      <h3 class="text-center">Velleyball</h3>
+      <img src="../Images/download (8).jpeg" alt="volleyball">
+      </a>
+    </div>
+
+    <!-- football -->
+    <div class="card2"><a href="#">
+      <h3 class="text-center">Football</h3>
+      <img src="../Images/Footballer Messi Misses Tax Fraud Trial Opening, Expected To Testify On Thursday.jpeg" alt="football">
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="ms-5">
+    <img src="../Images/logo pink.png" alt="logo" width="250px">
+    <div>
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="pricing.html">PRICING</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>STAY CONNECTED</h3>
+      <ul>
+        <li><a href="tournaments.html">TOURNAMENTS</a></li>
+        <li><a href="sports.html">SPORTS</a></li>
+        <li><a href="profile.html">PROFILE</a></li>
+      </ul>
+    </div>
+    <div class="contact-info">
+      <h3>CONTACT US</h3>
+      <p>📍 123 Gaming Arena Blvd, City, State,<br>&nbsp;&nbsp; Zip Code, Country</p>
+      <p>📞 +91 XXXXXXXXXX</p>
+      <p>📧 Support@Yourpartystore.Com</p>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📷</a>
+        <a href="#">📱</a>
+        <a href="#">💼</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/index.js">  </script>
+
+</body>
+</html>
